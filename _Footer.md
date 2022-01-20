@@ -1,1 +1,1 @@
-Text Trader is a collaborative project with the students at Cascadia College's Mobile Application Development program in conjunction with Washington State Board for Community and Technical Colleges.
+_Text Trader is a collaborative project with the students at Cascadia College's [Mobile Application Development](http://www.cascadia.edu/programs/degrees/mobas.aspx) program and the Washington State Board for Community and Technical Colleges._

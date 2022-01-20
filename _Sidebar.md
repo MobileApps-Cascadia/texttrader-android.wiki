@@ -3,18 +3,16 @@
 ***
 ### Overview
 * [Home](https://github.com/MobileApps-Cascadia/texttrader-android/wiki)
+* [Development](https://github.com/MobileApps-Cascadia/texttrader-android/wiki/Development)
 * [Product Backlog]()
-* [Screenshots]()
 ### Diagrams
-
+* [Flow Diagram](https://github.com/MobileApps-Cascadia/texttrader-android/wiki/Flow-Diagram)
 ### Documents
 * [Personas](https://github.com/MobileApps-Cascadia/texttrader-android/wiki/Personas)
 * [User Stories](https://github.com/MobileApps-Cascadia/texttrader-android/wiki/User-Stories)
-* [Development](https://github.com/MobileApps-Cascadia/texttrader-android/wiki/Development)
-  * [Flow Diagram](https://github.com/MobileApps-Cascadia/texttrader-android/wiki/Flow-Diagram)
-  * [Logo Prototyping](https://github.com/MobileApps-Cascadia/texttrader-android/wiki/Logo-Prototyping)
-  * [Color Palette & Inspiration](https://github.com/MobileApps-Cascadia/texttrader-android/wiki/Color-Palette)
-  * [Prototype Development](https://github.com/MobileApps-Cascadia/texttrader-android/wiki/Prototype-Development)
-  * [Future Concerns](https://github.com/MobileApps-Cascadia/texttrader-android/wiki/Future-Concerns)
+* [Logo Prototyping](https://github.com/MobileApps-Cascadia/texttrader-android/wiki/Logo-Prototyping)
+* [Color Palette & Inspiration](https://github.com/MobileApps-Cascadia/texttrader-android/wiki/Color-Palette)
+* [Prototype Development](https://github.com/MobileApps-Cascadia/texttrader-android/wiki/Prototype-Development)
 * [Features](https://github.com/MobileApps-Cascadia/texttrader-android/wiki/Features)
 * [Data Model](https://github.com/MobileApps-Cascadia/texttrader-android/wiki/Data-Model)
+* [Future Concerns](https://github.com/MobileApps-Cascadia/texttrader-android/wiki/Future-Concerns)

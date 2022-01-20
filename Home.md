@@ -3,8 +3,12 @@
 
 # Project Overview
 
-## What is Text Trader?
+## Text Trader for Android
 
-**Text Trader** is textbook swapping application available for college students. Students looking to take advantage of their already owned textbooks can list their books up on the application to trade for another textbook or donate. Students can then message one another to meet on campus to exchange textbooks.
+**Text Trader** is a user-friendly textbook swapping Android application available for college students. This app is for students looking to take advantage of their collection of textbooks by listing those books on the app to make them available as a donation or trade textbooks with other students. Students can then message one another to meet on campus to exchange those textbooks.
 
-A user friendly iOS application that users can browse books, search books using a search bar for text titles, ISBN codes or authors. A messaging section for users to communicate when they've found the book of their choice.
+The app contains the following sections:
+
+* Users can browse books
+* Users can search books using a search bar for text titles, ISBN codes, or authors. 
+* Users can message one another in the messaging section when they've found the book of their choice.

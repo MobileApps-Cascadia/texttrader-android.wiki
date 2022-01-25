@@ -9,8 +9,7 @@ Hobbies: Surfing, Gaming
 Joe just finished his third quarter at Every Community College and is preparing for his new quarter. He wants to locate books for his coming classes and at the same time get rid of his growing stack of textbooks from his previous classes. Joe wants to be able to communicate both with students that want his books, and the students who have the books he needs to arrange a time and place to meet up and trade
 
 ### Needs
-To download the application.
-To access the app, create a user account.
+To download the application. To access the app, create a user account. Post books. Communicate with other students.
 
 ### Technical Background
 
@@ -28,7 +27,7 @@ Jane recently finished her Bachelor's program. She wants to donate books to peer
 
 ### Needs
 To download application
-Post book
+Post books
 Location to drop off books for pick up.
 
 ### Technical Background

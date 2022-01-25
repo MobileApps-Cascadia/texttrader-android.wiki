@@ -32,4 +32,4 @@ Post book
 Location to drop off books for pick up.
 
 ### Technical Background
-She has basic technical knowledge that any 22 would have who attends college. She has been using a computer since elementary school so she understands how to use it.
+She has basic technical knowledge that any 22 year old would have who attends college. She has been using a computer since elementary school so she understands how to use it.

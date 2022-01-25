@@ -1,15 +1,12 @@
 ## Persona 1
 
-Name: Joe Student
+Name: Joe Junior
 Occupation: Full-time student
 Age: 20
 Hobbies: Surfing, Gaming
 
 ### Goals
-Needs to post a book that they want to trade.
-Wants to locate a book that he needs for a class this quarter.
-Communicate both with people wanting his book, and the people who have the book he wants
-Arrange a time to meet at a trade location at school.
+Joe just finished his third quarter at Every Community College and is preparing for his new quarter. He wants to locate books for his coming classes and at the same time get rid of his growing stack of textbooks from his previous classes. Joe wants to be able to communicate both with students that want his books, and the students who have the books he needs to arrange a time and place to meet up and trade
 
 ### Needs
 To download the application.
@@ -17,24 +14,22 @@ To access the app, create a user account.
 
 ### Technical Background
 
-Joe is a stem student but is not specifically studying CS but is an engineer.  He has extensive experience with general use of computers so the process of creating a user account and uploading a book will be easy.
+Joe is a stem student but is not specifically studying CS but is an engineer.  He has extensive experience with the general use of computers so the process of creating a user account and uploading a book will be easy.
 
 ## Persona 2
 
-Name: Jane Lady
-Occupation: Student
+Name: Jane Dunn
+Occupation: Graduate Student
 Age: 22
 Hobbies: Hiking, Biking
 
 ### Goals
-Just wants to donate a book someone else can pick up.
-Post book.
-Find the drop off location at the school.
+Jane recently finished her Bachelor's program. She wants to donate books to peers that are going through the undergraduate program. She wants to be able to Post books and find the drop-off locations at the school.
 
 ### Needs
 To download application
 Post book
-Location to drop off book for pick up.
+Location to drop off books for pick up.
 
 ### Technical Background
-She has basic technical knowledge that any 22 would have who attends college.  She has been using a computer since elementary school so she understands how to use it.
+She has basic technical knowledge that any 22 would have who attends college. She has been using a computer since elementary school so she understands how to use it.

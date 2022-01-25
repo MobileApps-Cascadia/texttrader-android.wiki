@@ -3,7 +3,7 @@
 ***
 ### Overview
 * [Home](https://github.com/MobileApps-Cascadia/texttrader-android/wiki)
-* Development
+* Development Notes
 * Product Backlog
 ### Diagrams
 * [Flow Diagram](https://github.com/MobileApps-Cascadia/texttrader-android/wiki/Flow-Diagram)

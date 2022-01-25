@@ -14,4 +14,3 @@
 * [iOS Prototype Development](https://github.com/MobileApps-Cascadia/texttrader-android/wiki/Prototype-Development)
 * [Features](https://github.com/MobileApps-Cascadia/texttrader-android/wiki/Features)
 * [Data Model](https://github.com/MobileApps-Cascadia/texttrader-android/wiki/Data-Model)
-* [Future Concerns](https://github.com/MobileApps-Cascadia/texttrader-android/wiki/Future-Concerns)

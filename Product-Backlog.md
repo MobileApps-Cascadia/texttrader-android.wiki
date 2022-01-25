@@ -8,4 +8,4 @@
 ### Completed Features
 | Product Name | Description | Completion Date |
 |--------------|-------------|-----------------|
-|Fix Alpha release issues|Complete issues discovered through User Testing for the Alpha version of the app|
+||||

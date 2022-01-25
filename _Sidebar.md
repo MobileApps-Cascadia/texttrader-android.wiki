@@ -10,7 +10,6 @@
 ### Documents
 * [Personas](https://github.com/MobileApps-Cascadia/texttrader-android/wiki/Personas)
 * [User Stories](https://github.com/MobileApps-Cascadia/texttrader-android/wiki/User-Stories)
-* [Logo Prototyping](https://github.com/MobileApps-Cascadia/texttrader-android/wiki/Logo-Prototyping)
 * [Color Palette & Inspiration](https://github.com/MobileApps-Cascadia/texttrader-android/wiki/Color-Palette)
 * [Prototype Development](https://github.com/MobileApps-Cascadia/texttrader-android/wiki/Prototype-Development)
 * [Features](https://github.com/MobileApps-Cascadia/texttrader-android/wiki/Features)

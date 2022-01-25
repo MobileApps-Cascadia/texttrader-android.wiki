@@ -1,0 +1,1 @@
+Text Trade-Android came after the development of Text Trader-iOS. The iOS counterpart had three months of a developmental head state. Many of the designs, prototypes, and initial core features were carried over to the Android side.

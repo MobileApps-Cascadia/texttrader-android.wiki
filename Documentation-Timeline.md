@@ -15,3 +15,4 @@ NOTE: Task not done have estimated completion dates and hours.
 |Edit Books Feature|This allows users to be able to edit books they have posted. This includes updating and deleting books.|8|||
 |Messaging Feature|This added feature allows users to message other users to set up a time and place to conduct the trade or  donation|8|||
 |Upload App to Google Play|research and upload the app to the Google app store|4|||
+|Recommendations for future development|Generate a backlog of features to add to the app for the future dev team.|2|||

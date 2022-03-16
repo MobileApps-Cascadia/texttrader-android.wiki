@@ -1,4 +1,4 @@
-NOTE: Tasks that are not done only have estimated hours (no completion date).
+NOTE: Work hours for tasks that are not complete (no completion date) are estimated work hours (no completion date).
 | TASK | DELIVERABLE | WORK HOURS | COMPLETION DATE |
 |------|-------------|-------|-----------------|
 |Create GitHub Repo|Create GitHub repository and its documentation (Readme, Wiki)|0|01/20/22|

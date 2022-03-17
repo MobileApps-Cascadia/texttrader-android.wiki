@@ -12,6 +12,6 @@
 * [Personas](https://github.com/MobileApps-Cascadia/texttrader-android/wiki/Personas)
 * [User Stories](https://github.com/MobileApps-Cascadia/texttrader-android/wiki/User-Stories)
 * [Color Palette & Inspiration](https://github.com/MobileApps-Cascadia/texttrader-android/wiki/Color-Palette)
-* [iOS Prototype Development](https://github.com/MobileApps-Cascadia/texttrader-android/wiki/Prototype-Development)
+* [iOS Prototype Development](https://github.com/MobileApps-Cascadia/texttrader-ios/wiki/Prototype-Development)
 * [Features](https://github.com/MobileApps-Cascadia/texttrader-android/wiki/Features)
 * [Data Model](https://github.com/MobileApps-Cascadia/texttrader-android/wiki/Data-Model)

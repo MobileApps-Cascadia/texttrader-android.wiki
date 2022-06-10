@@ -7,6 +7,6 @@
 The following working features of the app (using mock data):
 
 * Ability to create a user account
-* Users can log in with account
+* Users can log in with their account
 * Users can browse books
 * Users can add more books to the browse list

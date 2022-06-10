@@ -6,7 +6,6 @@
 * [Notes For The Next Developers](https://github.com/MobileApps-Cascadia/texttrader-android/wiki/Development-Notes)
 * [App Screenshoots and Assets](https://github.com/MobileApps-Cascadia/texttrader-android/wiki/App-Screenshoots)
 * [Product Backlog](https://github.com/MobileApps-Cascadia/texttrader-android/wiki/Product-Backlog)
-* [Document Timeline](https://github.com/MobileApps-Cascadia/texttrader-android/wiki/Documentation-Timeline)
 ### Diagrams
 * [Flow Diagram](https://github.com/MobileApps-Cascadia/texttrader-android/wiki/Flow-Diagram)
 ### Documents
